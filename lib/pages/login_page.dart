@@ -80,7 +80,7 @@ class _LoginPageState extends State<LoginPage> {
 
               // Judul atau salam pembuka.
               const Text(
-                'Sign In',
+                'Login Dulu Boy',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: Colors.white,
